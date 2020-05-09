@@ -112,9 +112,9 @@ source SIMULATE-IT
 | Port    |  Size  | Direction | Description                     |
 | ------- | ------ | --------- | ------------------------------- |
 | `rst`   |    1   |   Input   | Synchronous Active High Reset   |
-| `clk`   |    1   |   Input   |  System Clock Input             |
+| `clk`   |    1   |   Input   | System Clock Input              |
 |         |        |           |                                 |
-| `iadr`  |  `AW`  |   Input   | Instruction Address             |
+| `iadr`  |  `AW`  |   Input   | Instruction Address Bus         |
 | `idati` |  `DW`  |   Input   | Instruction Input Bus           |
 | `idato` |  `DW`  |   Output  | Instruction Output Bus          |
 | `isel`  | `DW/8` |   Input   | Byte Select Signals             |
@@ -152,9 +152,9 @@ source SIMULATE-IT
 | Port    |  Size  | Direction | Description                     |
 | ------- | ------ | --------- | ------------------------------- |
 | `rst`   |    1   |   Input   | Synchronous Active High Reset   |
-| `clk`   |    1   |   Input   |  System Clock Input             |
+| `clk`   |    1   |   Input   | System Clock Input              |
 |         |        |           |                                 |
-| `dadr`  |  `AW`  |   Input   | Data Address                    |
+| `dadr`  |  `AW`  |   Input   | Data Address Bus                |
 | `ddati` |  `DW`  |   Input   | Data Input Bus                  |
 | `ddato` |  `DW`  |   Output  | Data Output Bus                 |
 | `dsel`  | `DW/8` |   Input   | Byte Select Signals             |
