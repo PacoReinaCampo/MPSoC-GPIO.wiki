@@ -1,8 +1,8 @@
-# MPSoC-MPI WIKI
+# MPSoC-GPIO WIKI
 
 ## Definition
 
-A Message Passing Interface (MPI) uses an object model to distinguish the general function from the specific implementations. The invoking program sends a message and relies on the object to select and execute the appropriate code. Using an intermediate layer essentially falls into two categories: encapsulation and distribution. Objects should be able to invoke services on other objects without knowing or caring about how those services are implemented.
+A General Purpose Input Output (GPIO) is an uncommitted digital signal pin on an Integrated Circuit whose behavior, including whether it acts as input or output, is controllable by the user at run time. The purpose of a GPIO is implemented by the designer of higher assembly level circuitry: the circuit board designer in the case of integrated circuit GPIOs.
 
 
 ## FRONT-END Open Source Tools
